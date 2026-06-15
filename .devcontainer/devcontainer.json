@@ -12,7 +12,7 @@
 			"installGradle": "true"
 		},
 		"ghcr.io/devcontainers-contrib/features/graalvm-asdf:2": {},
-		"ghcr.io/devcontainers/features/node:1": {}
+		"ghcr.io/devcontainers/features/node:2": {}
 	},
 
 	// Use 'forwardPorts' to make a list of ports inside the container available locally.
